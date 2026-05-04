@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: pub
+
+  kafka:
+    bootstrap-servers: localhost:9092
+    template:
+      default-topic: MY.TEST.TOPIC.1
+
+server:
+  port: 8082
