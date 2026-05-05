@@ -19,4 +19,10 @@ public class PubController {
         System.out.println("Request " + text);
         pubService.sendText(text);
     }
+
+    @PostMapping("/send-json")
+    public void sendJsn(@RequestBody String text) {
+        System.out.println("Request " + text);
+        pubService.sendJson(text);
+    }
 }
